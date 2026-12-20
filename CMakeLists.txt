@@ -10,8 +10,8 @@ project(gtid_info)
 
 set(PLUGIN_NAME "gtid_info")
 set(PLUGIN_AUTHOR "lefred")
-set(PLUGIN_VERSION "0.2.2")
-set(PLUGIN_HEX_VERSION "0x000202")
+set(PLUGIN_VERSION "0.3.0")
+set(PLUGIN_HEX_VERSION "0x000300")
 set(PLUGIN_DESCRIPTION "MariaDB plugin that adds small utility SQL function")
 set(PLUGIN_LICENSE "PLUGIN_LICENSE_GPL")
 
