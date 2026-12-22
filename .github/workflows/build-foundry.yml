@@ -22,7 +22,24 @@ jobs:
         13.1
         13.2
       #test_suites: greeting
-      almalinux_version: "10"
+      almalinux_version: |
+        9
+        10
+      fedora_versions: |
+        43 
+        44 
+        45
+      # Ubuntu: jammy (22.04), noble (24.04), resolute (26.04), stonking (26.10)
+      # Debian: bookworm (12), trixie (13), sid (unstable)
+      deb_distributions: |
+        jammy 
+        noble
+        resolute
+        stonking
+        bookworm
+        trixie
+        sid 
       allow_partial_release: true
       package_formats: tgz deb rpm
       portable_tgz: true
+      
