@@ -115,7 +115,7 @@ on:
 
       # Tests
       run_mtr:
-        description: "Run the marina MTR suite (on the Ubuntu 24.04 runner build)"
+        description: "Run the plugin's MTR suite (on the Ubuntu 24.04 runner build)"
         type: boolean
         default: false
 
